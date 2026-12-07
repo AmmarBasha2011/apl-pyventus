@@ -1,0 +1,20 @@
+{
+  "name": "pyventus",
+  "package": "pyventus",
+  "version": "1.0.0",
+  "title": "مكتبة pyventus — مكتبة pyventus للغة APL للغة APL",
+  "description": "مكتبة pyventus للغة APL. كلمات عربية للغة APL تلف حزمة pyventus.",
+  "entry": "pyventus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyventus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyventus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyventus"
+}
