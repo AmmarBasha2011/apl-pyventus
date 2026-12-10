@@ -3,7 +3,7 @@
  "package": "pyventus",
  "version": "1.0.0",
  "title": "مكتبة pyventus للغة APL",
- "description": "مكتبة pyventus للغة APL. كلمات عربية للغة APL تلف حزمة pyventus.",
+ "description": "برمجة أحداث وتفاعل بأسماء عربية: المشتركون والأحداث والجدولة.",
  "entry": "pyventus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
