@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pyventus للغة APL
 
 مكتبة pyventus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyventus`.
